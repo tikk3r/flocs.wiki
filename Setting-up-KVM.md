@@ -16,7 +16,10 @@ Finally, to start KVM now and on startup we enable the `libvirt` service with
     sudo systemctl start libvirtd
     sudo systemctl enable libvirtd
 
-If everything succeeded, you should be able to run `virt-manager` to see a graphical interface to create virtual machines. If text looks like gibberish, it is likely due to some X11 packages missing. Install these with
+If everything succeeded, you should be able to run `virt-manager` to see a graphical interface to create virtual machines.
+
+### Troubleshooting
+If text looks like gibberish, it is likely due to some X11 packages missing. Install these with
 
     sudo yum -y install "@X Window System" xorg-x11-xauth xorg-x11-fonts-* xorg-x11-utils -y
 
