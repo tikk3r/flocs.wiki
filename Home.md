@@ -4,4 +4,4 @@ Here we will collect information about building singularity images for LOFAR dat
 
 The provided Singularity recipes are universal and images that are built using them, should be usable anywhere and are not limited to the GRID infrastructure in any way.
 
-To ensure the best compatability, we compile the software on a virtual machine (VM) emulating Intel's Sandy Bridge architecture, running CentOS 7.5.
+To ensure the best compatability, we compile the software on a virtual machine (VM) emulating Intel's Sandy Bridge architecture, running CentOS 7.5. The host system can, in practice, run any OS, but we are using CentOS 7.5 as well.
