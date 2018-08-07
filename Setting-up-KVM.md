@@ -8,8 +8,7 @@ We will be using the Kernel-based Virtual Machine (KVM) for virtualization. This
 
 If there is output, you're good to go. If not, inquire if nested VMs can be enabled. Next we can install KVM with
 
-    sudo yum -y groupinstall "Virtualization"
-    sudo yum -y install qemu-img  libvirt libvirt-python libvirt-client
+    sudo yum install qemu-kvm qemu-img virt-manager libvirt libvirt-python libvirt-client virt-install virt-viewer bridge-utils
 
 If everything succeeded, you should be able to run `virt-manager` to see a graphical interface to create virtual machines. If text looks like gibberish, it is likely due to some X11 packages missing. Install these with
 
