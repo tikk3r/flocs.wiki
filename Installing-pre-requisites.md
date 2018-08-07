@@ -12,7 +12,8 @@ To build Singularity images several software packages need to be installed. All 
     sudo yum install -y squashfs-tools
 
 **Singularity**
-Well...
+
+Kind of why we are here...
 
     git clone https://github.com/singularityware/singularity.git
     cd singularity
@@ -21,6 +22,9 @@ Well...
     make
     sudo make install
 
+By default singularity installs in `/usr/local/bin`, which is not in the path for sudo commands. Edit the relevant file with
+    sudo visudo
+and add `/usr/local/bin` to the `secure_path` entry.
 
 # Optional
 The software in this section is optional.
