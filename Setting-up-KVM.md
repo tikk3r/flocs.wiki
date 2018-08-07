@@ -29,3 +29,5 @@ To set up a new VM, go through the following steps:
     * Under "CPUs" select "Sandy Bridge" in the Configuration subsection.
     * Under "Display Spice" select "VNC server" as the type. This will solve an issue later on with keyboard forwarding, due to the VM being nested.
 7) Hit "Finish" and start the installation.
+
+## Internet access in the VM
