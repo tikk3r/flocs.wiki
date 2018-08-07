@@ -23,7 +23,9 @@ Kind of why we are here...
     sudo make install
 
 By default singularity installs in `/usr/local/bin`, which is not in the path for sudo commands. Edit the relevant file with
+
     sudo visudo
+
 and add `/usr/local/bin` to the `secure_path` entry.
 
 # Optional
