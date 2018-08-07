@@ -10,14 +10,15 @@ If there is output, you're good to go. If not, inquire if nested VMs can be enab
 
     sudo yum install qemu-kvm qemu-img virt-manager libvirt libvirt-python libvirt-client virt-install virt-viewer bridge-utils
 
-If everything succeeded, you should be able to run `virt-manager` to see a graphical interface to create virtual machines. If text looks like gibberish, it is likely due to some X11 packages missing. Install these with
-
-    sudo yum -y install "@X Window System" xorg-x11-xauth xorg-x11-fonts-* xorg-x11-utils -y
 
 Finally, to start KVM now and on startup we enable the `libvirt` service with
 
     sudo systemctl start libvirtd
     sudo systemctl enable libvirtd
+
+If everything succeeded, you should be able to run `virt-manager` to see a graphical interface to create virtual machines. If text looks like gibberish, it is likely due to some X11 packages missing. Install these with
+
+    sudo yum -y install "@X Window System" xorg-x11-xauth xorg-x11-fonts-* xorg-x11-utils -y
 
 If an error `Unable to connect to libvirt` occurs when running virt-manager, try
 
