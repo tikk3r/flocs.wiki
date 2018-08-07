@@ -14,6 +14,11 @@ If everything succeeded, you should be able to run `virt-manager` to see a graph
 
     sudo yum -y install "@X Window System" xorg-x11-xauth xorg-x11-fonts-* xorg-x11-utils -y
 
+Finally, to start KVM now and on startup we enable the `libvirt` service with
+
+    sudo systemctl start libvirtd
+    sudo systemctl enable libvirtd
+
 ## Creating a virtual machine
 To set up a new VM, go through the following steps:
 1) Go to `File > New Virtual Machine`.
