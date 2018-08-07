@@ -1,0 +1,1 @@
+To build Singularity images several software packages need to be installed.
