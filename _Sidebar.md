@@ -4,6 +4,6 @@
 [Troubleshooting](https://github.com/tikk3r/lofar-grid-hpccloud/wiki/Setting-up-KVM#troubleshooting)
 
 ## Building Singularity images
-[Installing pre-requisites](https://github.com/tikk3r/lofar-grid-hpccloud/wiki/Installing-pre-requisites#requirements)
+[Installing pre-requisites](https://github.com/tikk3r/lofar-grid-hpccloud/wiki/Building-the-image#requirements)
 
-[Building the image](https://github.com/tikk3r/lofar-grid-hpccloud/wiki/Installing-pre-requisites)
+[Building the image](https://github.com/tikk3r/lofar-grid-hpccloud/wiki/Building-the-image)
