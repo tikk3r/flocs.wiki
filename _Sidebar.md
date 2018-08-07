@@ -2,3 +2,4 @@
 [Setting up KVM](https://github.com/tikk3r/lofar-grid-hpccloud/wiki/Setting-up-KVM)
 
 ## Building Singularity images
+https://github.com/tikk3r/lofar-grid-hpccloud/wiki/Installing-pre-requisites
