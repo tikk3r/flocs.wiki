@@ -1,5 +1,16 @@
 # Required
-To build Singularity images several software packages need to be installed.
+To build Singularity images several software packages need to be installed. All of these will be installed when running [vm_essentials.sh](https://github.com/tikk3r/lofar-grid-hpccloud/blob/master/vm_essentials.sh), but are listed here as well for clarity.
+
+**Singularity dependencies**
+
+    sudo yum install -y build-essential libtool autotools-devel automake autoconf libarchive-devel
+
+**SquashFS tools**
+
+    Needed if you want to create images using the SquashFS file system, e.g. the qcow2 format that Singularity uses by default.
+
+    sudo yum install -y squashfs-tools
+    
 
 
 # Optional
