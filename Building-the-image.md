@@ -62,4 +62,4 @@ To build the Singularity image, simply run the following command:
 
 where `<image>` is the name the image will have and `<recipe>` is the Singularity recipe file.
 
-**Important:** the software does _not_ compile with the latest casarest _release_. Pulling from master works, so just leave the version at `latest` in the recipe.
+**Important:** For some reason, the software does _not_ compile with the latest casarest _release_. Pulling from master works, so just leave the version at `latest` in the recipe.
