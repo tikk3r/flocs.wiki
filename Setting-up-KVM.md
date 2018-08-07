@@ -19,6 +19,12 @@ Finally, to start KVM now and on startup we enable the `libvirt` service with
     sudo systemctl start libvirtd
     sudo systemctl enable libvirtd
 
+If an error `Unable to connect to libvirt` occurs when running virt-manager, try
+
+    sudo usermod --append --groups libvirt $USER
+
+It is apparently caused by a conflict in the VM between it being installed as root and using it as a user.
+
 ## Creating a virtual machine
 To set up a new VM, go through the following steps:
 1) Go to `File > New Virtual Machine`.
