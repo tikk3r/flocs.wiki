@@ -1,5 +1,5 @@
 # Required
-To build Singularity images several software packages need to be installed. All of these will be installed when running [vm_essentials.sh](https://github.com/tikk3r/lofar-grid-hpccloud/blob/master/vm_essentials.sh), but are listed here as well for clarity.
+To build Singularity images several software packages need to be installed inside the VM where the image will be built. All of these will be installed when running [vm_essentials.sh](https://github.com/tikk3r/lofar-grid-hpccloud/blob/master/vm_essentials.sh), but are listed here as well for clarity.
 
 **Singularity dependencies**
 
