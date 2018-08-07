@@ -34,7 +34,7 @@ To set up a new VM, go through the following steps:
 7) Hit "Finish" and start the installation.
 
 ## Internet access in the VM
-
+This isn't as straightforward as it looks apparently...
 
 ## Troubleshooting
 ### Weird text or symbols in virt-manager
