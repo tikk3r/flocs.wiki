@@ -10,7 +10,16 @@ To build Singularity images several software packages need to be installed. All 
     Needed if you want to create images using the SquashFS file system, e.g. the qcow2 format that Singularity uses by default.
 
     sudo yum install -y squashfs-tools
-    
+
+**Singularity**
+Well...
+
+    git clone https://github.com/singularityware/singularity.git
+    cd singularity
+    ./autogen.sh
+    ./configure --prefix=/usr/local
+    make
+    sudo make install
 
 
 # Optional
