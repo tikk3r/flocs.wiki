@@ -51,3 +51,13 @@ The OS-included Docker may not be the newest version (at least not on CentOS). T
         --add-repo \
        https://download.docker.com/linux/centos/docker-ce.repo
     sudo yum -y install docker-ce
+
+## Building
+
+For detailed information about Singularity, please visit their documentation: https://www.sylabs.io/docs/
+
+To build the Singularity image, simply run the following command:
+
+    sudo singularity build <image>.simg <recipe>
+
+where `<image>` is the name the image will have and `<recipe>` is the Singularity recipe file.
