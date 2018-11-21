@@ -6,7 +6,7 @@
 ## Building Singularity images
 [Installing pre-requisites](https://github.com/tikk3r/lofar-grid-hpccloud/wiki/Building-the-image#requirements)
 
-[Building the image](https://github.com/tikk3r/lofar-grid-hpccloud/wiki/Building-the-image)
+[Building the image](https://github.com/tikk3r/lofar-grid-hpccloud/wiki/Building-the-image#building)
 
 ## Running Singularity images
 [Running commands with the image](https://github.com/tikk3r/lofar-grid-hpccloud/wiki/Running-an-image)
