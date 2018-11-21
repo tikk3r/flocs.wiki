@@ -19,7 +19,20 @@ These guides are based off of the CentOS images built with the [Singularity reci
 For the sake of options, we are going to assume separate directories for the software containing your prefactor and losoto installations, the data directory and the runtime/working directories, respectively.
 
 ### Setting up the pipeline
-The prefactor pipeline is run under the genericpipeline framework, provided by the LOFAR software in the image. You will have to configure the `pipeline.cfg` and `Pre-Facet-Calibrator.parset` or `Pre-Facet-Target.parset` files. 
+The prefactor pipeline is run under the genericpipeline framework, provided by the LOFAR software in the image. You will have to configure the `pipeline.cfg` and `Pre-Facet-Calibrator.parset` or `Pre-Facet-Target.parset` files. The parsets are straightforward to adjust to your needs. For `pipeline.cfg`, you will need to adjust the following settings in the `[DEFAULT]` section:
+
+    [DEFAULT]
+    lofarroot=/opt/lofar/lofar
+    casaroot=/opt/lofar/casacore
+    pyraproot=
+    hdf5root=
+    wcsroot=/opt/lofar/wcslib
+    aoflaggerroot=/opt/lofar/aoflagger
+    pythonpath=/opt/lofar/lofar/lib64/python2.7/site-packages
+    runtime_directory=/path/to/runtime
+    recipe_directories=[%(pythonpath)s/lofar,%(pythonpath)s/lofarpipe/recipes,/path/to/prefactor]
+    working_directory=/path/to/working
+    task_files = [%(lofarroot)s/share/pipeline/tasks.cfg]
 
 ### Running the pipeline
 After all files are properly set up, running the pipeline is as simple as running
