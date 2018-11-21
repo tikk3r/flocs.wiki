@@ -19,7 +19,7 @@ These guides are based off of the CentOS images built with the [Singularity reci
 For the sake of options, we are going to assume separate directories for the software containing your prefactor and losoto installations, the data directory and the runtime/working directories, respectively.
 
 ### Setting up the pipeline
-The prefactor pipeline is run under the genericpipeline framework, provided by the LOFAR software in the image. You will have to configure the `pipeline.cfg` and `Pre-Facet-Calibrator.parset` or `Pre-Facet-Target.parset` files. The parsets are straightforward to adjust to your needs. For `pipeline.cfg`, you will need to adjust the following settings in the `[DEFAULT]` section:
+The prefactor pipeline is run under the genericpipeline framework, provided by the LOFAR software in the image. You will have to configure the `pipeline.cfg` and `Pre-Facet-Calibrator.parset` or `Pre-Facet-Target.parset` files. The parsets should have LoSoTo pointing to `/opt/lofar/losoto/bin/losoto`. For `pipeline.cfg`, you will need to adjust the following settings in the `[DEFAULT]` section:
 
     [DEFAULT]
     lofarroot=/opt/lofar/lofar
