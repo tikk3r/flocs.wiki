@@ -1,4 +1,4 @@
-# Running software
+# Running software in general
 ## Direct or indirect
 Programs can be run in two ways: indirectly through `singularity shell` or directly through `singularity exec`. As their names imply, the `shell` command starts a shell in the container, from which you can then access its contents. Alternatively, one can directly execute a command in the containers environment, by running `singularity exec <command>`.
 
@@ -12,3 +12,4 @@ or
 
     singularity exec -B /some/data/directory,/some/other/directory <command>
 
+# Running LOFAR specific software
