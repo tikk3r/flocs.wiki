@@ -9,4 +9,5 @@
 [Building the image](https://github.com/tikk3r/lofar-grid-hpccloud/wiki/Building-the-image#building)
 
 ## Running Singularity images
-[Running commands with the image](https://github.com/tikk3r/lofar-grid-hpccloud/wiki/Using-an-image)
+[Running commands with the image](https://github.com/tikk3r/lofar-grid-hpccloud/wiki/Using-an-image#running-software-in-general)
+[Running LOFAR software](https://github.com/tikk3r/lofar-grid-hpccloud/wiki/Using-an-image#running-lofar-specific-software)
