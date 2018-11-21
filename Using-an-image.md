@@ -38,4 +38,3 @@ The prefactor pipeline is run under the genericpipeline framework, provided by t
 After all files are properly set up, running the pipeline is as simple as running
 
     singularity exec -B /path/to/software,/path/to/data,/path/to/rundir,/path/to/workdir genericpipeline.py -d -c pipeline.cfg Pre-Facet-Calibrator.parset
-## DDFacet/killMS/DDF-pipeline
