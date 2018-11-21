@@ -13,3 +13,16 @@ or
     singularity exec -B /some/data/directory,/some/other/directory <command>
 
 # Running LOFAR specific software
+These guides are based off of the CentOS images built with the [Singularity recipe](https://github.com/tikk3r/lofar-grid-hpccloud/blob/master/Singularity). Here all software is installed under `/opt/lofar`. Note that this is not the case for the KERN images.
+
+## Prefactor
+For the sake of options, we are going to assume separate directories for the software containing your prefactor and losoto installations, the data directory and the runtime/working directories, respectively.
+
+### Setting up the pipeline
+The prefactor pipeline is run under the genericpipeline framework, provided by the LOFAR software in the image. You will have to configure the `pipeline.cfg` and `Pre-Facet-Calibrator.parset` or `Pre-Facet-Target.parset` files. 
+
+### Running the pipeline
+After all files are properly set up, running the pipeline is as simple as running
+
+    singularity exec -B /path/to/software,/path/to/data,/path/to/rundir,/path/to/workdir genericpipeline.py -d -c pipeline.cfg Pre-Facet-Calibrator.parset
+## DDFacet/killMS/DDF-pipeline
