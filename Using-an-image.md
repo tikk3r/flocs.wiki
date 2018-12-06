@@ -20,19 +20,35 @@ For the sake of options, we are going to assume separate directories for the sof
 
 ### Setting up the pipeline
 The prefactor pipeline is run under the genericpipeline framework, provided by the LOFAR software in the image. You will have to configure the `pipeline.cfg` and `Pre-Facet-Calibrator.parset` or `Pre-Facet-Target.parset` files. The parsets should have LoSoTo pointing to `/opt/lofar/losoto/bin/losoto`. For `pipeline.cfg`, you will need to adjust the following settings in the `[DEFAULT]` section:
-
-    [DEFAULT]
-    lofarroot=/opt/lofar/lofar
-    casaroot=/opt/lofar/casacore
-    pyraproot=
-    hdf5root=
-    wcsroot=/opt/lofar/wcslib
-    aoflaggerroot=/opt/lofar/aoflagger
-    pythonpath=/opt/lofar/lofar/lib64/python2.7/site-packages
-    runtime_directory=/path/to/runtime
-    recipe_directories=[%(pythonpath)s/lofar,%(pythonpath)s/lofarpipe/recipes,/path/to/prefactor]
-    working_directory=/path/to/working
-    task_files = [%(lofarroot)s/share/pipeline/tasks.cfg]
+```
+[DEFAULT]
+lofarroot=/opt/lofar/lofar
+casaroot=/opt/lofar/casacore
+pyraproot=
+hdf5root=
+wcsroot=/opt/lofar/wcslib
+aoflaggerroot=/opt/lofar/aoflagger
+pythonpath=/opt/lofar/lofar/lib64/python2.7/site-packages
+runtime_directory=/path/to/runtime
+recipe_directories=[%(pythonpath)s/lofar,%(pythonpath)s/lofarpipe/recipes,/path/to/prefactor]
+working_directory=/path/to/working
+task_files = [%(lofarroot)s/share/pipeline/tasks.cfg]
+```
+When installing the software from KERN, the setup is a little bit different:
+```
+[DEFAULT]
+lofarroot=/usr/
+casaroot=/usr/
+pyraproot= 
+hdf5root=
+wcsroot=/usr/lib
+aoflaggerroot=
+pythonpath=/usr/lib/python2.7/dist-packages/
+runtime_directory=rundir
+recipe_directories=[%(pythonpath)s/lofar,%(pythonpath)s/lofarpipe/recipes,/usr/lib/prefactor,/usr/share/prefactor]
+working_directory=workdir
+task_files = [/usr/share/pipeline/tasks.cfg]
+```
 
 ### Running the pipeline
 After all files are properly set up, running the pipeline is as simple as running
