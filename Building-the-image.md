@@ -56,8 +56,22 @@ The OS-included Docker may not be the newest version (at least not on CentOS). T
 
 For detailed information about Singularity, please visit their documentation: https://www.sylabs.io/docs/
 
-To build the Singularity image, simply run the following command:
+The Singularity container will be built in multiple stages. First the base container (here referred to as `lofar_base.simg`) is built, which has the OS and all general dependencies installed. The LOFAR container (here referred to as `lofar.simg`) is then built using this base container as a starting point.
 
-    sudo singularity build <image>.simg <recipe>
+To build the base Singularity image, run the following command:
 
-where `<image>` is the name the image will have and `<recipe>` is the Singularity recipe file.
+    sudo singularity build lofar_base.simg Singularity.lofarbase
+
+then build the LOFAR container using
+
+    sudo singularity build lofar.simg Singularity.lofar
+
+NOTE: by default `Singularity.lofar` pulls the base image from Singularity-hub. Change the recipe accordingly if you want to build from a local base image! To build from a local image, replace
+
+    Bootstrap: shub
+    From: tikk3r/lofar-grid-hpccloud:lofarbase
+
+with
+
+    Bootstrap: localimage
+    From: /path/to/lofar_base.simg
