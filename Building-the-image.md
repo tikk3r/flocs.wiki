@@ -75,3 +75,9 @@ with
 
     Bootstrap: localimage
     From: /path/to/lofar_base.simg
+
+## Downloading an existing image.
+Both the LOFAR base image and the LOFAR image are also available on Singularity Hub. To download one of these, use singularity pull:
+
+    singularity pull -name custom_name.simg shub://tikk3r/lofar-grid-hpccloud:lofarbase
+    singularity pull -name custom_name.simg shub://tikk3r/lofar-grid-hpccloud:lofar
