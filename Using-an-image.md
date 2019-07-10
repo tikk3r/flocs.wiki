@@ -7,10 +7,10 @@ Most likely you'll want to write back files after your work is done. By default,
 
 For example, if your command needs to acces `/some/data/directory`, you would bind it with
 
-    singularity exec --bind /some/data/directory,/some/other/directory <command>
+    singularity exec --bind /some/data/directory,/some/other/directory <image> <command>
 or
 
-    singularity exec -B /some/data/directory,/some/other/directory <command>
+    singularity exec -B /some/data/directory,/some/other/directory <image> <command>
 
 # Running LOFAR specific software
 These guides are based off of the CentOS images built with the [Singularity recipe](https://github.com/tikk3r/lofar-grid-hpccloud/blob/master/Singularity). Here all software is installed under `/opt/lofar`. Note that this is not the case for the KERN images.
@@ -53,4 +53,4 @@ task_files = [/usr/share/pipeline/tasks.cfg]
 ### Running the pipeline
 After all files are properly set up, running the pipeline is as simple as running
 
-    singularity exec -B /path/to/software,/path/to/data,/path/to/rundir,/path/to/workdir genericpipeline.py -d -c pipeline.cfg Pre-Facet-Calibrator.parset
+    singularity exec -B /path/to/software,/path/to/data,/path/to/rundir,/path/to/workdir <image> genericpipeline.py -d -c pipeline.cfg Pre-Facet-Calibrator.parset
