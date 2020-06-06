@@ -13,7 +13,7 @@ or
     singularity exec -B /some/data/directory,/some/other/directory <image> <command>
 
 # Running LOFAR specific software
-These guides are based off of the CentOS images built with the [Singularity recipe](https://github.com/tikk3r/lofar-grid-hpccloud/blob/master/Singularity). Here all software is installed under `/opt/lofar`. Note that this is not the case for the KERN images.
+These guides are based off of the Fedora images. Here all software is installed under `/opt/lofar`. Note that this is not the case for the KERN images.
 
 ## Prefactor
 For the sake of options, we are going to assume separate directories for the software containing your prefactor and losoto installations, the data directory and the runtime/working directories, respectively.
@@ -26,28 +26,13 @@ lofarroot=/opt/lofar/lofar
 casaroot=/opt/lofar/casacore
 pyraproot=
 hdf5root=
-wcsroot=/opt/lofar/wcslib
+wcsroot=/usr/lib64
 aoflaggerroot=/opt/lofar/aoflagger
 pythonpath=/opt/lofar/lofar/lib64/python2.7/site-packages
 runtime_directory=/path/to/runtime
 recipe_directories=[%(pythonpath)s/lofar,%(pythonpath)s/lofarpipe/recipes,/path/to/prefactor]
 working_directory=/path/to/working
 task_files = [%(lofarroot)s/share/pipeline/tasks.cfg]
-```
-When installing the software from KERN, the setup is a little bit different:
-```
-[DEFAULT]
-lofarroot=/usr/
-casaroot=/usr/
-pyraproot= 
-hdf5root=
-wcsroot=/usr/lib
-aoflaggerroot=
-pythonpath=/usr/lib/python2.7/dist-packages/
-runtime_directory=rundir
-recipe_directories=[%(pythonpath)s/lofar,%(pythonpath)s/lofarpipe/recipes,/usr/lib/prefactor,/usr/share/prefactor]
-working_directory=workdir
-task_files = [/usr/share/pipeline/tasks.cfg]
 ```
 
 ### Running the pipeline
