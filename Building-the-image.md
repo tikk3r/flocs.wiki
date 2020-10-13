@@ -66,7 +66,7 @@ then build the LOFAR container using
 
     sudo singularity build lofar_sksp.sif Singularity.lofar_sksp
 
-NOTE: by default `Singularity.lofar` pulls the base image from Singularity-hub. Change the recipe accordingly if you want to build from a local base image! To build from a local image, replace
+NOTE: by default `Singularity.lofar_sksp` pulls the base image from Singularity-hub. **Change the recipe accordingly if you want to build from a local base image!** To build from a local image, replace
 
     Bootstrap: shub
     From: tikk3r/lofar-grid-hpccloud:lofarbase
